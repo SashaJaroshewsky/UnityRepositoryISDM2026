@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "name": "Reset",
+    "maps": [
+        {
+            "name": "Tools",
+            "id": "716f33c0-3bdf-4826-9422-eef3bbd096bc",
+            "actions": [
+                {
+                    "name": "Reset",
+                    "type": "Button",
+                    "id": "5ad5fd57-d2b7-4e20-a518-9df5ea90d325",
+                    "expectedControlType": "",
+                    "processors": "",
+                    "interactions": "",
+                    "initialStateCheck": false
+                }
+            ],
+            "bindings": [
+                {
+                    "name": "",
+                    "id": "5e4f5932-7d74-4c96-8b4f-1de472a9191b",
+                    "path": "<Keyboard>/space",
+                    "interactions": "",
+                    "processors": "",
+                    "groups": "",
+                    "action": "Reset",
+                    "isComposite": false,
+                    "isPartOfComposite": false
+                }
+            ]
+        }
+    ],
+    "controlSchemes": []
+}
